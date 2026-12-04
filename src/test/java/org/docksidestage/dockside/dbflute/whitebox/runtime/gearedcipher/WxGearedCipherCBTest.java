@@ -21,6 +21,13 @@ import org.docksidestage.dockside.unit.UnitContainerTestCase;
  */
 public class WxGearedCipherCBTest extends UnitContainerTestCase {
 
+    // _/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/
+    // big test is existing in this test project: 
+    // https://github.com/dbflute-test/dbflute-test-dbms-mysql
+    //
+    // in dockside, for basic test
+    // _/_/_/_/_/_/_/_/
+
     // ===================================================================================
     //                                                                           Attribute
     //                                                                           =========
